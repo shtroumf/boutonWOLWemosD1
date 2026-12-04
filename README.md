@@ -2,8 +2,8 @@
 
 À chaque boot (mise sous tension ou appui sur `RST`), le D1 mini :
 
-1. se connecte au WiFi `hotshots` (WPA2, **2,4 GHz**),
-2. envoie plusieurs **magic packets Wake-on-LAN** à `A4:BB:6D:3F:E7:99`,
+1. se connecte au WiFi `yourwifi` (WPA2, **2,4 GHz**),
+2. envoie plusieurs **magic packets Wake-on-LAN** à `AA:BB:CC:DD:EE:FF`,
 3. coupe le WiFi et passe en **sommeil profond infini**.
 
 Appuyer sur `RST` = réveiller la puce = renvoyer un paquet = allumer le PC.
@@ -98,7 +98,7 @@ En tête du `.ino` :
 ```cpp
 static const char*    WIFI_SSID = "yourwifi";
 static const char*    WIFI_PASS = "yourpassword";
-static const uint8_t  TARGET_MAC[6] = { 0xA4, 0xBB, 0x6D, 0x3F, 0xE7, 0x99 };
+static const uint8_t  TARGET_MAC[6] = { 0xAA, 0xBB, 0xCC, 0xDD, 0xEE, 0xFF };
 static const uint16_t WOL_PORTS[] = { 9, 7 };
 static const uint8_t  REPEAT = 3;
 static const uint32_t WIFI_TIMEOUT_MS = 20000;
